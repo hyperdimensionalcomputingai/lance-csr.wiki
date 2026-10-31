@@ -486,4 +486,3 @@ All paths are under [`crates/lance-csr/src/`](https://github.com/hyperdimensiona
 | [`datafusion_planner/`](https://github.com/hyperdimensionalcomputingai/lance-csr/tree/main/crates/lance-csr/src/datafusion_planner) | Graph plan → DataFusion plan; `builder/expand_ops.rs` decides CSR vs join per hop |
 | [`engine.rs`](https://github.com/hyperdimensionalcomputingai/lance-csr/blob/main/crates/lance-csr/src/engine.rs) | `CypherEngine`: snapshots, session setup, refresh, plan template cache |
 | [`query/deadline.rs`](https://github.com/hyperdimensionalcomputingai/lance-csr/blob/main/crates/lance-csr/src/query/deadline.rs) | `DeadlineJoins` and `with_execution_deadline` |
-Welcome to the lance-csr wiki!
