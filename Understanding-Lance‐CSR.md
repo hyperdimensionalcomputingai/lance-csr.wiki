@@ -1,7 +1,7 @@
 # How lance-csr extends DataFusion for graphs
 
 > [!NOTE]
-> Current as of release version v0.5.1 (as of 1 November 2026)
+> Current as of release version v0.5.1, published 1 November 2026
 
 **lance-csr** is an openCypher engine for graphs whose nodes and relationships are ordinary
 [Lance](https://lancedb.github.io/lance/) datasets (or Arrow tables). It is built on
