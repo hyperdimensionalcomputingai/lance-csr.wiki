@@ -27,7 +27,7 @@ This page is a tour of those extensions. For user-facing documentation see the
 7. [Join statistics for graph workloads](#join-statistics-for-graph-workloads)
 8. [Indexes that live next to Lance](#indexes-that-live-next-to-lance)
 9. [Execution plumbing](#execution-plumbing)
-10. [What it buys](#what-it-buys)
+10. [Benchmarks](#benchmarks)
 11. [Source map](#source-map)
 
 ---
@@ -442,7 +442,7 @@ The delta sits on top of an immutable base shared between snapshots, exactly lik
 
 ---
 
-## What it buys
+## Benchmarks
 
 Independent, unaudited measurements on one machine (Apple M5, 24 GB); geometric means of per-query ratios over the
 queries both engines answered correctly. Full tables and reproduction steps are on the
